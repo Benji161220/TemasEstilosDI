@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView
+<ScrollView xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
@@ -14,11 +14,12 @@
 
     >
     <TableRow>
+
         <ImageView
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:src="@drawable/persona"
-            android:contentDescription="Icono nombre"/>
+            android:id="@+id/imageView7"
+            android:layout_width="48dp"
+            android:layout_height="match_parent"
+            app:srcCompat="@android:drawable/ic_menu_my_calendar" />
 
         <EditText
             android:layout_width="207dp"
@@ -52,16 +53,16 @@
         android:layout_height="match_parent">
 
         <ImageView
+            android:id="@+id/imageView"
             android:layout_width="wrap_content"
-            android:layout_height="40dp"
-            android:contentDescription="Icono teléfono"
-            android:src="@drawable/camara" />
+            android:layout_height="wrap_content"
+            app:srcCompat="@android:drawable/ic_menu_camera" />
 
         <ImageView
-            android:layout_width="216dp"
-            android:layout_height="40dp"
-            android:contentDescription="Icono teléfono"
-            android:src="@drawable/android" />
+            android:id="@+id/imageView4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:srcCompat="@drawable/captura_de_pantalla_2025_10_11_140520" />
 
         <Button
             android:id="@+id/Btn"
@@ -72,32 +73,48 @@
     </TableRow>
 
     <TableRow>
+
         <ImageView
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:src="@drawable/telefono"
-            android:contentDescription="Icono telefono"/>
+            android:id="@+id/imageView2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:srcCompat="@android:drawable/stat_sys_phone_call" />
+
         <EditText
             android:layout_width="200dp"
             android:layout_height="40dp"
             android:hint="Teléfono"
             android:inputType="phone"/>
+
     </TableRow>
-    <TableRow>
+
+    <TableRow android:layout_height="38dp">
+
         <ImageView
-            android:layout_width="40dp"
-            android:layout_height="40dp" />
+            android:id="@+id/imageView6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:srcCompat="@drawable/correo" />
+
+        <ImageView
+            android:id="@+id/imageView8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:srcCompat="@drawable/android" />
+
         <Spinner
             android:id="@+id/spinner"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_height="wrap_content" />
     </TableRow>
     <TableRow>
+
         <ImageView
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:src="@drawable/correo"
-            android:contentDescription="Icono correo"/>
+            android:id="@+id/imageView3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:srcCompat="@android:drawable/ic_dialog_email" />
+
         <EditText
             android:layout_width="40dp"
             android:layout_height="40dp"

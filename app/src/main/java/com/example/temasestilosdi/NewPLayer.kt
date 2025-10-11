@@ -1,6 +1,7 @@
 package com.example.temasestilosdi
 
-import android.os.Bundleimport androidx.activity.enableEdgeToEdge
+import android.os.Bundle
+import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
