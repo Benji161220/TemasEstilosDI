@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity"
+    android:gravity="center"
+    android:padding="15dp"
+    android:background="@color/morelight_gray">
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TableRow
+            android:layout_width="595dp"
+            android:layout_height="match_parent">
+
+
+            <Space
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="77dp"
+                android:layout_marginBottom="15dp"
+                android:text="Play Juegos"
+                android:textAlignment="center"
+                android:textColor="@color/gray"
+                android:textSize="38dp" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="624dp"
+            android:layout_height="match_parent">
+
+            <Button
+                android:id="@+id/button"
+                android:layout_width="220dp"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/light_gray"
+                android:text="PLAY"
+                android:textColor="@color/black" />
+
+
+            <TableRow
+                android:layout_width="168dp"
+                android:layout_height="match_parent"></TableRow>
+
+            <Button
+                android:id="@+id/button1"
+                android:layout_width="171dp"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/light_gray"
+                android:backgroundTintMode="@color/black"
+                android:text="NEW PLAYER"
+                android:textColor="@color/black" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="514dp"
+            android:layout_height="77dp">
+
+            <Button
+                android:id="@+id/button2"
+                android:layout_width="231dp"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/light_gray"
+                android:text="PREFERENCES"
+                android:textColor="@color/black" />
+
+            <TableRow></TableRow>
+
+            <Button
+                android:id="@+id/button3"
+                android:layout_width="231dp"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/light_gray"
+                android:text="ABOUT"
+                android:textColor="@color/black" />
+
+        </TableRow>
+
+    </TableLayout>
+
+</LinearLayout>
